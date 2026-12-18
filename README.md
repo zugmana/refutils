@@ -1,6 +1,7 @@
 # refutils
-Some scripts to interact with common API for scientific references
-
-The script retrieve_author.py uses clarivate API and gets a list of an authors co-authors and their respective cities.
-The script get ris, will save a ris file of a csv file containing a column with the ref from a manuscript and the doi.
-These scripts are provided as is, and need to be adapted for certain needs and use cases.
+Updated scripts as used in the JAACAP editorial analysis. 
+This version will process the information of the table using clarivate API to retrieve h-index.
+A second script will organize the data into relevant fields. 
+If attempting to use this you will need to to edit the line that references to the API key.
+I've started to work on an alternative to use crossref but did not finish as it was not necessary. 
+There are some left over lines commented over.
